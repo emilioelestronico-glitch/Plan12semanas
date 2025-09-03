@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Plan Calistenia PWA</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0b0e11">
+</head>
+<body>
+  <h1>Plan Calistenia PWA</h1>
+  <p>Si ves esto, la página mínima de la PWA está operativa. Te pasaré el archivo completo en el ZIP.</p>
+  <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
+  </script>
+</body>
+</html>
